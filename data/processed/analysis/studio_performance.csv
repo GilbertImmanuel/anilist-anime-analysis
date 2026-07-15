@@ -1,0 +1,204 @@
+studio_id,studio_name,is_animation_studio,count,avg_score,delta_vs_global
+6182,CygamesPictures,True,15,76.33,14.84
+6071,Shuka,True,20,76.05,14.56
+6309,Studio Bind,True,11,74.64,13.15
+6426,HMCH,True,10,74.2,12.71
+6470,Motion Magic,True,18,73.67,12.18
+6485,B.CMAY PICTURES,True,17,73.41,11.92
+6145,Science SARU,True,22,73.0,11.51
+2,Kyoto Animation,True,117,72.7,11.21
+6148,NUT,True,10,72.1,10.61
+569,MAPPA,True,93,72.06,10.57
+314,WHITE FOX,True,41,71.95,10.46
+43,ufotable,True,53,71.89,10.4
+6393,Sparkly Key Animation,True,56,71.82,10.33
+6222,CloverWorks,True,68,71.69,10.2
+4,bones,True,133,71.51,10.02
+287,david production,True,45,71.47,9.98
+6213,Lapin Track,False,14,71.43,9.94
+6312,Studio KAI,True,23,70.83,9.34
+858,WIT STUDIO,True,84,70.71,9.22
+456,Lerche,True,66,70.68,9.19
+333,TYO Animations,True,20,70.45,8.96
+6164,Studio VOLN,False,10,70.4,8.91
+8,Artland,True,22,70.32,8.83
+6484,Original Force,True,13,70.31,8.82
+132,P.A.WORKS,True,57,70.25,8.76
+6068,TROYCA,True,24,70.12,8.63
+4418,8-bit,True,60,70.07,8.58
+44,Shaft,True,116,70.06,8.57
+561,A-1 Pictures,True,200,70.01,8.52
+47,Studio Khara,True,14,69.71,8.22
+6289,Drive,True,13,69.46,7.97
+7368,TOHO animation STUDIO,True,10,69.4,7.91
+6109,Studio Signpost,True,22,69.27,7.78
+6638,studio MOTHER,True,11,69.18,7.69
+6116,Bandai Namco Pictures,True,58,69.17,7.68
+32,Manglobe,True,24,69.08,7.59
+803,TRIGGER,True,34,69.0,7.51
+11,MADHOUSE,True,233,68.94,7.45
+10,Production I.G,True,227,68.71,7.22
+6149,Platinum Vision,True,11,68.64,7.15
+957,CONNECT,True,16,68.56,7.07
+1,Studio Pierrot,True,108,68.45,6.96
+6180,Bibury Animation Studios,True,16,68.31,6.82
+60,Actas,True,47,68.17,6.68
+537,SANZIGEN,True,44,68.14,6.65
+6075,Lay-duce,True,21,68.1,6.61
+7,J.C.STAFF,True,264,68.02,6.53
+73,TMS Entertainment,True,197,67.87,6.38
+6154,Dandelion Animation Studio,False,11,67.55,6.06
+6126,Felix Film,True,17,67.53,6.04
+18,Toei Animation,True,226,67.12,5.63
+112,Brain's Base,True,91,67.11,5.62
+6077,Orange,True,23,67.09,5.6
+6074,C-Station,True,17,67.06,5.57
+34,Hal Film Maker,True,32,67.03,5.54
+95,Doga Kobo,True,85,66.86,5.37
+6206,Dongwoo Animation,False,17,66.82,5.33
+14,Sunrise,True,242,66.81,5.32
+6371,Yostar Pictures,True,21,66.81,5.32
+290,Kinema Citrus,True,61,66.8,5.31
+418,Studio Gokumi,True,49,66.76,5.27
+300,SILVER LINK.,True,113,66.71,5.22
+6142,Geno Studio,True,14,66.71,5.22
+35,Seven Arcs,True,46,66.3,4.81
+6288,Maho Film,True,16,66.12,4.63
+39,Daume,True,16,66.12,4.63
+6778,Wonder Cat Animation,True,18,66.06,4.57
+30,Ajiado,True,34,65.91,4.42
+21,Studio Ghibli,True,23,65.91,4.42
+6103,PINE JAM,True,16,65.81,4.32
+94,Telecom Animation Film,True,45,65.76,4.27
+6162,Foch,True,37,65.7,4.21
+6729,miHoYo Anime,False,18,65.61,4.12
+247,Shin-Ei Animation,True,90,65.61,4.12
+6314,Okuruto Noboru,True,15,65.6,4.11
+6321,Colored Pencil Animation,True,12,65.58,4.09
+6212,Big Firebird Cultural Media,False,19,65.53,4.04
+41,Satelight,True,89,65.49,4.0
+51,diomedéa,True,49,65.45,3.96
+334,Ordet,True,12,65.42,3.93
+27,Xebec,True,94,65.31,3.82
+5,Bee Train,True,23,65.3,3.81
+37,Studio DEEN,True,209,65.24,3.75
+4419,Studio Colorido,True,27,65.19,3.7
+6,Gainax,True,35,65.17,3.68
+309,GoHands,True,33,65.09,3.6
+6546,GARDEN,True,12,65.08,3.59
+6069,Studio 3Hz,True,17,65.06,3.57
+6381,FENZ,True,10,65.0,3.51
+6052,C2C,True,22,64.95,3.46
+463,M.S.C,True,14,64.93,3.44
+6117,Zero-G,True,37,64.92,3.43
+405,T-REX,True,87,64.84,3.35
+126,Studio Comet,True,41,64.83,3.34
+839,LIDENFILMS,True,99,64.82,3.33
+91,feel.,True,59,64.78,3.29
+200,Tezuka Productions,True,32,64.78,3.29
+96,Yumeta Company,True,27,64.56,3.07
+163,Asread,True,22,64.45,2.96
+179,A.C.G.T.,True,31,64.45,2.96
+6391,Studio LAN,True,18,64.44,2.95
+6138,BLADE,True,16,64.38,2.89
+88,AIC A.S.T.A.,True,19,64.32,2.83
+6292,ENGI,True,23,64.13,2.64
+6712,Gift-o’-Animation,True,10,64.0,2.51
+6589,Studio JEMI,True,10,64.0,2.51
+6854,NewGeneration,True,20,63.95,2.46
+118,SynergySP,True,53,63.79,2.3
+7284,Gekkou,True,10,63.7,2.21
+28,OLM,True,198,63.64,2.15
+6413,DMM.futureworks,True,10,63.6,2.11
+36,Studio Gallop,True,24,63.58,2.09
+553,Marvy Jack,True,11,63.55,2.06
+3,GONZO,True,101,63.54,2.05
+437,Kamikaze Douga,True,18,63.44,1.95
+911,Passione,True,37,63.41,1.92
+22,Nippon Animation,True,43,63.4,1.91
+894,Graphinica,True,22,63.27,1.78
+4420,Production IMS,True,24,63.21,1.72
+6067,POLYGON PICTURES,True,34,63.15,1.66
+103,Tatsunoko Production,True,69,63.13,1.64
+83,AIC Spirits,True,12,63.08,1.59
+6216,GEEKTOYS,True,18,63.06,1.57
+196,Ashi Productions,True,17,63.0,1.51
+6687,FLAT STUDIO,True,11,63.0,1.51
+48,AIC,True,55,62.96,1.47
+4399,project No.9,True,42,62.9,1.41
+6179,dwarf,False,10,62.9,1.41
+6852,Studio 1st,True,46,62.78,1.29
+6073,Millepensee,True,25,62.6,1.11
+70,Nomad,True,38,62.39,0.9
+6108,AXsiZ,True,13,62.38,0.89
+6140,Haoliners Animation,True,46,62.33,0.84
+136,Vega Entertainment,False,10,62.1,0.61
+218,ZEXCS,True,53,62.09,0.6
+235,Shirogumi,True,20,61.85,0.36
+951,NAZ,True,19,61.74,0.25
+6159,Yokohama Animation Lab,False,24,61.71,0.22
+354,Encourage Films,True,16,61.69,0.2
+7213,Shion,True,12,61.67,0.18
+6176,L² Studio,True,14,61.64,0.15
+292,AIC Plus+,True,16,61.5,0.01
+6946,Rabbit Gate,True,14,61.29,-0.2
+6211,Thundray,False,11,61.27,-0.22
+6195,Sola Digital Arts,False,12,61.08,-0.41
+101,Studio Hibari,True,41,61.05,-0.44
+397,Bridge,True,25,61.0,-0.49
+13,Studio 4°C,True,45,60.87,-0.62
+6475,Ruo Hong Culture,True,51,60.78,-0.71
+6481,CG Year,True,17,60.65,-0.84
+443,Studio PuYUKAI,True,43,60.63,-0.86
+6573,Sunrise Beyond,True,10,60.6,-0.89
+86,Group TAC,True,20,60.5,-0.99
+6258,W-Toon Studio,False,15,60.47,-1.02
+229,The Answer Studio,True,10,60.4,-1.09
+6101,Signal.MD,True,33,60.36,-1.13
+6144,Selfish,True,11,60.27,-1.22
+541,Seven,True,102,60.22,-1.27
+6143,TYPHOON GRAPHICS,True,15,60.13,-1.36
+6085,BOOTLEG,True,12,60.08,-1.41
+6265,Wawayu Animation,False,14,59.93,-1.56
+6105,Marza Animation Planet,False,12,59.75,-1.74
+6858,BREAKBOTTLE,True,21,59.71,-1.78
+866,Fanworks,True,31,59.71,-1.78
+6134,PoRO petit,True,27,59.56,-1.93
+346,Hoods Entertainment,True,26,59.38,-2.11
+365,PoRO,True,13,59.31,-2.18
+120,TNK,True,42,59.29,-2.2
+38,ARMS,True,48,59.25,-2.24
+6125,EMT Squared,True,40,59.18,-2.31
+6298,Studio Houkiboshi,True,18,58.94,-2.55
+6252,Lesprit,False,12,58.75,-2.74
+473,Ascension,True,11,58.64,-2.85
+24,Studio Fantasia,True,13,58.23,-3.26
+81,Radix,True,19,58.05,-3.44
+207,Magic Bus,True,25,58.04,-3.45
+6093,Queen Bee,True,28,57.96,-3.53
+4079,Studio 9 Maiami,False,31,57.68,-3.81
+291,CoMix Wave,True,42,57.57,-3.92
+122,Tokyo Kids,True,11,57.27,-4.22
+406,Asahi Production,True,31,57.19,-4.3
+6284,Nur,False,27,56.89,-4.6
+6478,Soyep,True,25,56.8,-4.69
+6479,Rocen,True,11,56.45,-5.04
+318,WAO World,True,15,56.4,-5.09
+6095,ZIZ Entertainment,False,11,56.36,-5.13
+400,Gathering,False,31,56.19,-5.3
+7455,Anime Antenna Iinkai,True,28,56.07,-5.42
+474,Shogakukan Music & Digital Entertainment,False,13,56.0,-5.49
+7454,Anime Antenna Group,True,17,55.88,-5.61
+6278,Suzuki Mirano petit,False,11,55.73,-5.76
+6072,Creators in Pack,True,26,55.27,-6.22
+6242,Majin petit,False,30,54.8,-6.69
+6183,studio A-CAT,False,18,54.28,-7.21
+6122,Gaina,True,17,53.94,-7.55
+330,Kanaban Graphics,True,10,53.9,-7.59
+6121,Pie in the sky,False,14,53.86,-7.63
+7472,Imagica Infos,False,14,53.57,-7.92
+6417,AQUA ARIS,True,51,52.08,-9.41
+6078,ILCA,False,28,51.29,-10.2
+276,DLE,True,67,50.42,-11.07
+7531,Imageworks Studio,True,12,50.17,-11.32
+432,Kachidoki Studio,False,13,44.77,-16.72

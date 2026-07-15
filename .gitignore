@@ -1,0 +1,35 @@
+# Raw API cache. Large and reproducible from AniList, so it stays out of git.
+# data/processed/ is committed on purpose so the Tableau workbook opens without
+# a re-pull.
+data/raw/
+
+# Internal build notes, kept off the public repo.
+anime_dashboard_spec.md
+
+# Tableau recovery and temp files
+*.twbr
+~*.twb*
+
+# Upload archives created when pushing extracts to Tableau Public
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cruft
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor and local settings
+.env
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+genre_name,title_count,median_popularity,avg_score
+Thriller,227,30385.0,68.45
+Drama,2486,10828.0,68.04
+Mystery,831,11442.0,67.85
+Supernatural,1569,12348.0,66.57
+Psychological,741,6147.0,65.76
+Sports,623,5669.0,65.63
+Romance,2255,10450.0,65.5
+Action,4093,5774.0,65.2
+Slice of Life,2485,4381.0,65.15
+Adventure,2674,2389.5,64.66
+Fantasy,3865,2429.0,63.9
+Mahou Shoujo,369,2840.0,63.79
+Sci-Fi,2033,3948.0,63.26
+Comedy,5693,2890.0,62.93
+Mecha,699,2883.0,61.77
+Music,745,2129.0,61.67
+Ecchi,822,13469.0,61.26
+Horror,399,5729.0,59.23
+Hentai,1436,1449.0,56.29

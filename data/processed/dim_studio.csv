@@ -1,0 +1,2148 @@
+studio_id,studio_name,is_animation_studio
+1,Studio Pierrot,True
+2,Kyoto Animation,True
+3,GONZO,True
+4,bones,True
+5,Bee Train,True
+6,Gainax,True
+7,J.C.STAFF,True
+8,Artland,True
+10,Production I.G,True
+11,MADHOUSE,True
+13,Studio 4°C,True
+14,Sunrise,True
+15,Sony Pictures Entertainment,False
+16,TV Tokyo,False
+17,Aniplex,False
+18,Toei Animation,True
+21,Studio Ghibli,True
+22,Nippon Animation,True
+23,Bandai Visual,False
+24,Studio Fantasia,True
+25,Milky Animation Label,True
+27,Xebec,True
+28,OLM,True
+29,VAP,False
+30,Ajiado,True
+31,NBCUniversal Entertainment Japan,False
+32,Manglobe,True
+33,WOWOW,False
+34,Hal Film Maker,True
+35,Seven Arcs,True
+36,Studio Gallop,True
+37,Studio DEEN,True
+38,ARMS,True
+39,Daume,True
+40,m.o.e.,False
+41,Satelight,True
+42,GDH,False
+43,ufotable,True
+44,Shaft,True
+45,Pink Pineapple,True
+47,Studio Khara,True
+48,AIC,True
+49,Remic,False
+50,KSS,False
+51,diomedéa,True
+52,Avex Entertainment,False
+53,Dentsu,False
+54,Mook Animation,True
+55,TV Asahi,False
+57,Touhouku Shinsha,False
+58,Square Enix,False
+59,Beat Frog,True
+60,Actas,True
+61,Frontier Works,False
+62,Shogakukan-Shueisha Productions,False
+63,Trinet Entertainment,False
+64,Sotsu,False
+65,Tokyo Movie Shinsha,True
+66,Key,False
+67,OB Planning,False
+68,Mushi Production,True
+69,Front Line,True
+70,Nomad,True
+71,Mellow Head,False
+73,TMS Entertainment,True
+75,Imagin,True
+76,Yomiuri TV,False
+77,APPP,True
+78,Picture Magic,True
+79,Genco,False
+80,Trans Arts,True
+81,Radix,True
+82,Marvelous Entertainment,False
+83,AIC Spirits,True
+84,Studio Rikka,True
+85,Konami,False
+86,Group TAC,True
+88,AIC A.S.T.A.,True
+89,BeSTACK,False
+91,feel.,True
+92,Starchild Records,False
+93,Studio Flag,True
+94,Telecom Animation Film,True
+95,Doga Kobo,True
+96,Yumeta Company,True
+97,ADV Films,False
+98,Sav! The World Productions,False
+99,Kitty Film,False
+100,TV Osaka,False
+101,Studio Hibari,True
+102,Funimation,False
+103,Tatsunoko Production,True
+104,Lantis,False
+107,Plum,True
+108,Media Factory,False
+109,Shouchiku,False
+110,Triangle Staff,True
+111,NHK,False
+112,Brain's Base,True
+113,Kadokawa Shoten,False
+114,Studio Matrix,True
+116,Broccoli,False
+117,Studio Izena,True
+118,SynergySP,True
+119,Viz Media,False
+120,TNK,True
+121,Active,False
+122,Tokyo Kids,True
+123,Victor Entertainment,False
+124,Animac,False
+126,Studio Comet,True
+127,Yomiko Advertising,False
+129,Silky’s,False
+130,CherryLips,False
+131,G&G Entertainment,True
+132,P.A.WORKS,True
+133,Shinyusha,False
+134,Horipro,False
+135,MediaNet,False
+136,Vega Entertainment,False
+137,PPM,False
+138,Himajin Planning,False
+139,NAS,False
+140,Animax,False
+141,Toei Video,False
+142,Asatsu DK,False
+143,Mainichi Broadcasting System,False
+144,Pony Canyon,False
+145,TBS,False
+146,CBC,False
+147,SKY Perfect Well Think,False
+148,Hakusensha,False
+149,SME Visual Works,False
+150,Sanrio,False
+152,Green Bunny,True
+153,SoftX,False
+154,E&G Films,True
+155,Animate,False
+156,Polygram Japan,False
+157,BMG Japan,False
+158,Kids Station,False
+159,Kodansha,False
+160,Rondo Robe,False
+161,Sogo Vision,False
+162,Character and Anime Dot Com,False
+163,Asread,True
+164,d-rights,False
+166,Movic,False
+167,Sega Games,False
+168,Shelty,False
+169,Fuji TV,False
+170,Imagica,False
+171,A Line,True
+172,Alchemist,False
+173,Alice Soft,False
+175,Planet,True
+176,Ginga Ya,True
+177,Studio Kyuuma,True
+178,Trilogy Future Studio,True
+179,A.C.G.T.,True
+182,Age,False
+191,Eiken,False
+192,Shinkuukan,False
+193,Idea Factory,False
+194,ANIK,True
+195,Pixy,False
+196,Ashi Productions,True
+197,Blue Bread,False
+198,Gakken,False
+200,Tezuka Productions,True
+203,Visual Arts,False
+204,Pioneer LDC,False
+205,Nihon Ad Systems,False
+206,Digital Works,False
+207,Magic Bus,True
+208,Three Fat Samurai,False
+209,Sol Blade,False
+210,Studio Tulip,True
+211,Rakuonsha,False
+212,Venus Vangard,False
+213,Half H.P Studio,False
+214,BS-i,False
+217,The Right Stuf International,False
+218,ZEXCS,True
+222,Jade Animation,True
+224,Toshiba EMI,False
+228,Daewon Media,False
+229,The Answer Studio,True
+230,Bandai,False
+233,Bandai Entertainment,False
+234,Oh! Production,True
+235,Shirogumi,True
+236,YTV,False
+238,AT-X,False
+239,Y.O.U.C,False
+240,Capcom,False
+241,Koei,True
+242,TV Setouchi,False
+245,Toho,False
+247,Shin-Ei Animation,True
+248,Tin House,True
+249,Robot,True
+250,Media Blasters,False
+253,Rikuentai,True
+254,Soft Garage,False
+255,Imagi,False
+256,Studio Kikan,True
+257,Jam,True
+258,Echo,True
+259,Kaeruotoko Shokai,False
+261,San-X,False
+262,Kadokawa Pictures USA,False
+265,Valkyria,False
+266,Natural High,False
+267,Five Ways,False
+268,Hot Bear,True
+270,NuTech Digital,False
+271,Barnum Studio,False
+273,Think Corporation,False
+274,Suzuki Mirano,False
+275,Kojiro Shishido Animation Works,True
+276,DLE,True
+278,Daiei,False
+279,Skouras,False
+282,Gentosha Comics,False
+283,KENMedia,False
+284,Central Park Media,False
+285,Four Some,False
+287,david production,True
+289,ACiD FiLM,False
+290,Kinema Citrus,True
+291,CoMix Wave,True
+292,AIC Plus+,True
+293,Picograph,False
+294,Discovery,False
+296,Critical Mass,False
+297,Armor,False
+298,Studio Anima,True
+299,Studio Pastoral,True
+300,SILVER LINK.,True
+301,Langmaor,False
+302,GODxDOG Production,False
+304,Primastea,False
+306,Magic Capsule,False
+307,Sunwoo Entertainment,False
+308,Yellow Film,True
+309,GoHands,True
+311,Enoki Films,False
+313,Omnibus Japan,False
+314,WHITE FOX,True
+315,DAX Production,False
+316,Nippon Shuppan Hanbai (Nippan) K.K.,False
+317,NHK Enterprises,False
+318,WAO World,True
+319,MS Pictures,False
+320,Maru Production,True
+321,Kitty Media,False
+322,Bee Media,True
+323,Nippon Columbia,False
+324,Directions,False
+325,Code,True
+327,Takara Tomy,False
+328,Casio Entertainment,False
+329,Phoenix Entertainment,True
+330,Kanaban Graphics,True
+331,Indeprox,False
+333,TYO Animations,True
+334,Ordet,True
+336,JM animation,True
+338,Studio Bogey,True
+340,Future Planet,False
+341,SamBakZa,False
+342,Japan Home Video,False
+343,Puzzle Animation,True
+344,Atlus,False
+345,TAKI Corporation,False
+346,Hoods Entertainment,True
+347,PrimeTime,True
+349,Itasca Studio,False
+350,The Village of Marchen,True
+351,Big West,False
+352,Kadokawa Pictures Japan,False
+353,Chungeorahm Film,False
+354,Encourage Films,True
+356,Cranberry,False
+357,Innocent Grey,False
+361,Oxybot,True
+364,Sovat Theater,True
+365,PoRO,True
+366,Tomoyasu Murata Company,True
+367,Heewon Entertainment,True
+370,Iyasakadou Film,False
+372,NIS America Inc.,False
+373,Panda Kojo,True
+374,Plus Heads,False
+375,I.Toon,True
+376,Sentai Filmworks,False
+378,Grasshoppa!,False
+379,Avaco Creative Studios,False
+380,Amuse,False
+382,Tokuma Shoten,False
+383,KMMJ Studios,False
+384,Trick Block,True
+386,Animaruya,True
+387,Blue Eyes,False
+389,I-move,True
+392,Enterbrain,True
+393,Epoch,False
+394,Misseri Studio,True
+395,OZ Inc.,True
+396,Wind Under the Wings,True
+397,Bridge,True
+398,Milky Cartoon,False
+399,Dream Force,True
+400,Gathering,False
+401,ChuChu,True
+402,ChiChinoya,False
+404,Studio Unicorn,True
+405,T-REX,True
+406,Asahi Production,True
+408,Amino,False
+409,Studio Egg,True
+410,Adult Source Media,False
+411,KBS Kyoto,False
+412,Studio Wombat,True
+413,Pastel,True
+414,Lemon Heart,False
+415,Warner Bros. Japan,False
+416,TAP,True
+417,Walt Disney Studios,False
+418,Studio Gokumi,True
+419,ElectromagneticWave,False
+420,ACC Production,False
+421,International Digital Artist,True
+422,Schoolzone,False
+423,Studio Eromatick,False
+424,Mary Jane,True
+426,Filmlink International,False
+429,Office AO,True
+430,Mad Box,True
+432,Kachidoki Studio,False
+433,View Works,False
+434,Synergy Japan,True
+436,AIC Build,True
+437,Kamikaze Douga,True
+440,Studio Kuma,True
+442,Minami Machi Bugyousho,True
+443,Studio PuYUKAI,True
+444,Jinni's Animation Studio,True
+445,Bliss Pictures,True
+446,RTHK,True
+448,Postgal Workshop,True
+449,KeyEast,True
+451,Cookie Jar Entertainment,False
+452,Knack Productions,False
+453,Tsuburaya Productions,True
+455,Palm Studio,True
+456,Lerche,True
+457,Venet,True
+458,Beijing Sharaku Art,True
+459,Nitroplus,False
+460,KLOCKWORX,False
+461,OLE-M,False
+462,Chaos Project,True
+463,M.S.C,True
+464,flying DOG,False
+465,Hasbro,False
+466,Digital Media Lab,False
+467,Discotek,False
+468,Nihon Falcom,False
+469,ING,False
+470,GAGA,False
+471,Shanghai Animation Film Studio,True
+472,Usagi.Ou,False
+473,Ascension,True
+474,Shogakukan Music & Digital Entertainment,False
+475,Ishikawa Pro,False
+476,The Berich,True
+478,Studio Blanc,True
+481,Office Take Off,True
+482,Automatic Flowers Studio,False
+483,Marvel Entertainment,False
+484,TOKYOPOP,False
+486,Digital Frontier,True
+487,Studio MWP,True
+488,Anchor Bay Films,False
+489,TCJ,False
+490,Maiden Japan,False
+493,Aniplex of America,False
+494,Studio Take Off,True
+495,Moonstone Cherry,False
+497,Studio Gram,True
+499,The Pokemon Company International,False
+501,Miramax Films,False
+503,Nintendo Co. Ltd.,False
+505,Nintendo of America,False
+507,Universal Studios,False
+513,Nikkatsu,False
+515,Fairy Dust,False
+517,Asmik Ace,False
+519,Collaboration Works,True
+521,Anpro,True
+523,SBS TV Production,False
+525,KAGAYA Studio,False
+527,Higa Brothers Production,True
+529,Lapis,True
+531,Elevenarts,False
+537,SANZIGEN,True
+539,Ultra Super Pictures,False
+541,Seven,True
+543,Studio Saki Makura,False
+547,Hobby Japan,False
+549,StudioRF Inc.,True
+551,Crossphere,False
+553,Marvy Jack,True
+555,Studio Chizu,True
+557,Zyc,False
+559,Purple Cow Studio Japan,False
+561,A-1 Pictures,True
+563,LandQ studios,True
+565,LMD,False
+567,Ether Kitten,True
+569,MAPPA,True
+571,Obtain Future,False
+573,JapanAnime,False
+575,Katsudou-manga-kan,False
+577,Tohokushinsha Film Corporation,False
+581,Sparky Animation,False
+585,Arplants,True
+587,Tomason,False
+591,Romanov Films,False
+593,Egg,False
+595,NYAV Post,False
+601,aNCHOR,False
+607,RAMS,False
+609,CAMMOT,False
+613,Jormungand Production Partners,False
+615,Dream Creation,False
+617,Sedic International,False
+619,Cospa,False
+621,SoftBank Creative Corp.,False
+623,Kimi To Boku Production Partners,False
+625,GP MEDIA JAPAN,False
+627,Madoka Partners,False
+629,Studio Sign,True
+631,Nelke Planning,False
+633,Tasogare Otome×Amnesia Production Partners,False
+635,CREi,False
+637,Möbius Tone,True
+639,GRIFFIN & KRYUGER,False
+643,Trinity Sound,False
+645,Audio Highs,False
+647,Memory-Tech,False
+649,Hakoniwa Academy Student Council,False
+653,tsuritama partners,False
+655,Volks,False
+657,Lucky Paradise,False
+661,Right Gauge,False
+663,Dwango Music Entertainment,False
+665,chara-ani.com,False
+667,AC Create,False
+669,Wargaming Japan,False
+675,Yomiuri Advertising,False
+677,Nexon,False
+681,ASCII Media Works,False
+685,Kadokawa Contents Gate,False
+687,Bandai Namco Live Creative,False
+689,NTT Docomo,False
+693,BS-TBS,False
+695,PEERLESS GERBERA,False
+697,Natsuiro Kiseki Production Partners,False
+699,feng,False
+701,Seikaisha,False
+703,Notes,False
+705,Project Railgun,False
+709,PPP,False
+711,Delfi Sound,False
+715,Dwango,False
+717,TV Tokyo Music,False
+719,Studio Mausu,False
+721,GANSIS,False
+723,Hotline,True
+725,IYUNO STUDIOS,False
+727,Kiyosumi High School Mahjong Club,False
+729,Raku High Student Council,False
+731,Inu x Boku SS Production Partners,False
+735,Slow Curve,False
+737,Sony Music Communications,False
+739,Project IS,False
+741,Toshiba Entertainment,False
+743,Project Eureka AO,False
+745,Cosmic Ray,False
+749,Pony Canyon Enterprise,False
+751,Marvelous,False
+753,PRA,True
+755,Jumondou,True
+757,Sony Music Entertainment,False
+759,Eye Move,False
+761,Sunny Side Up,True
+763,Miracle Robo,False
+765,Sakura Create,True
+767,Majin,True
+769,Fujipacific Music,False
+773,Peter Pan Creation,False
+775,Bushiroad,False
+777,Hakuhodo DY Music & Pictures,False
+779,AMG MUSIC,False
+781,Studio NOA,True
+783,GKIDS,False
+785,Advance Syakujii,True
+787,Happinet Pictures,False
+789,BIGLOBE,False
+791,Dentsu Entertainment USA,False
+795,Yahoo! Japan,False
+797,Houbunsha,False
+799,indigo line,False
+801,Nihikime no Dozeu,False
+803,TRIGGER,True
+805,AIC Frontier,False
+811,Hangzhou Shimei Pictures,True
+813,SoftCel Pictures,False
+815,EMI,False
+817,WField,False
+819,NEXT Animation Studio,True
+821,Cotton Doll,True
+823,Lune Pictures,True
+825,Fifth Avenue,False
+827,Amber Film Works,False
+829,GRAPH77,True
+833,Kyotoma,False
+835,UNLIMITED Partners,False
+837,I0plus,False
+839,LIDENFILMS,True
+841,Saban Entertainment,False
+843,BS Fuji,False
+845,Project No Name,False
+847,Senran Kagura Partners,False
+848,Kazami Gakuen Koushiki Douga-bu,False
+850,Kenji Studio,False
+852,Nexus,True
+854,Solid Vox,False
+856,Charaction,False
+858,WIT STUDIO,True
+860,Triple X,False
+862,Pashmina,True
+866,Fanworks,True
+870,Index,False
+872,Shingeki no Kyojin Team,False
+874,Flex Comics,False
+876,G-mode,False
+878,An DerCen,True
+880,gimik,False
+882,Toranoana,False
+884,Strawberry Meets Pictures,False
+886,Cinema Tohoku,False
+890,Karaku,False
+892,NOTTV,False
+894,Graphinica,True
+896,Larx Entertainment,True
+898,Xebec Zwei,True
+901,Tsubasa Entertainment,False
+903,Studio Zealot,True
+905,Tokuma Japan Communications,False
+907,AYCO,True
+909,Studio Kelmadick,True
+911,Passione,True
+913,Ryukyu Asahi Broadcasting,False
+919,Ankama,False
+921,Dynamic Planning,False
+923,CyberStep,False
+925,Earth Star Entertainment,False
+929,Animation Do,True
+931,Poncotan,True
+937,Studio Kaab,True
+939,Tama Production,True
+941,Iwatobi High School Swimming Club,False
+943,Marine ENTERTAINMENT Inc.,False
+945,Vasoon Animation,True
+949,teamKG,False
+951,NAZ,True
+953,Soft on Demand,False
+955,Harmonic,False
+957,CONNECT,True
+961,Baramiri,False
+963,MAGES.,False
+965,Crimson Star Media,False
+967,GRANTdesign,False
+969,Ray,False
+2312,CyberConnect2,False
+2443,D3,False
+2524,4Kids Entertainment,False
+3592,NHK-BS2,False
+4079,Studio 9 Maiami,False
+4271,Studio G-1Neo,True
+4399,project No.9,True
+4418,8-bit,True
+4419,Studio Colorido,True
+4420,Production IMS,True
+5792,AT-2,False
+6052,C2C,True
+6053,Toaru Hikuushi e no Koiuta Partners,False
+6054,Poplar,False
+6055,"Wake Up, Girls! Partners",False
+6056,DIVE II Entertainment,False
+6057,Nippon Ichi Software,False
+6058,JTB Entertainment,False
+6059,Moretsu Pirates Production Parnters,False
+6061,Benesse Corporation,False
+6062,STEVE N' STEVEN,False
+6063,DropWave,False
+6064,infinite,False
+6065,Project Walkure,False
+6066,Asahi Shimbun,False
+6067,POLYGON PICTURES,True
+6068,TROYCA,True
+6069,Studio 3Hz,True
+6071,Shuka,True
+6072,Creators in Pack,True
+6073,Millepensee,True
+6074,C-Station,True
+6075,Lay-duce,True
+6076,office DCI,True
+6077,Orange,True
+6078,ILCA,False
+6079,Tomovies,True
+6081,Studio Dice,False
+6082,Rising Force,True
+6083,HiLLS,True
+6084,Mitsu,True
+6085,BOOTLEG,True
+6086,REALTHING,True
+6087,AniMan,True
+6089,VANILLA,False
+6091,WHITE BEAR,True
+6092,GOLD BEAR,True
+6093,Queen Bee,True
+6094,King Bee,True
+6095,ZIZ Entertainment,False
+6096,Slash,False
+6097,Angelfish,False
+6098,Mediabank,False
+6099,CHIPPAI,True
+6100,Pollyanna Graphics Inc,False
+6101,Signal.MD,True
+6102,Kinoshita Group,False
+6103,PINE JAM,True
+6105,Marza Animation Planet,False
+6106,EDGE,True
+6107,Joker Films,False
+6108,AXsiZ,True
+6109,Studio Signpost,True
+6112,12 Diary Holders,False
+6113,Po10tial,False
+6114,501st JOINT FIGHTER WING,False
+6115,MAM,False
+6116,Bandai Namco Pictures,True
+6117,Zero-G,True
+6119,GEMBA,False
+6120,Neft Film,True
+6121,Pie in the sky,False
+6122,Gaina,True
+6123,Mirai Film,True
+6124,Studio! Cucuri,True
+6125,EMT Squared,True
+6126,Felix Film,True
+6127,EGG FIRM,True
+6128,Bunny Walker,True
+6129,Tencent Animation & Comics,False
+6130,G.CMay Animation & Film,True
+6131,Bouncy,True
+6132,Tengu Kobou,True
+6133,Lambert,False
+6134,PoRO petit,True
+6135,Sound Drive,False
+6136,CANON RECORDINGS,False
+6137,Studio M2,True
+6138,BLADE,True
+6140,Haoliners Animation,True
+6141,Tetra,True
+6142,Geno Studio,True
+6143,TYPHOON GRAPHICS,True
+6144,Selfish,True
+6145,Science SARU,True
+6146,Yaoyorozu,False
+6147,Studio Ponoc,True
+6148,NUT,True
+6149,Platinum Vision,True
+6150,Qualia Animation,True
+6152,Koo-Ki,False
+6153,Show-Ten,False
+6154,Dandelion Animation Studio,False
+6155,Collaboration Works petit,False
+6156,Craftar,False
+6157,Twilight Studio,False
+6158,Glovision,False
+6159,Yokohama Animation Lab,False
+6160,Shimogumi,False
+6161,Shogakukan,False
+6162,Foch,True
+6163,Studio Jam,False
+6164,Studio VOLN,False
+6165,A-Real,False
+6166,production doA,False
+6167,drop,False
+6168,Dynamo Pictures,False
+6169,Studio Animal,False
+6170,Studio Flad,False
+6171,Exit Tunes,False
+6172,Yaoqi,False
+6173,EBS,False
+6174,Penta Show Studios,False
+6175,DR Movie,False
+6176,L² Studio,True
+6177,B&T,True
+6178,Enlight Pictures,False
+6179,dwarf,False
+6180,Bibury Animation Studios,True
+6181,Juicy Mango,False
+6182,CygamesPictures,True
+6183,studio A-CAT,False
+6184,Amineworks,False
+6185,XFLAG PICTURES,False
+6186,comico,False
+6187,xenron,False
+6188,Art Port,False
+6189,Triple A,False
+6190,BSP,False
+6191,Maxwell E-Cube,False
+6192,Real-T,False
+6193,Picona Creative Studio,False
+6194,Lilix,False
+6195,Sola Digital Arts,False
+6196,BITGANG,False
+6197,Tate Anime,False
+6198,Helo,False
+6199,Twin Engine,False
+6200,Studio Dadashow,False
+6201,EKACHI EPILKA,False
+6202,King Records,False
+6203,iQIYI,False
+6205,KJJ Animation,False
+6206,Dongwoo Animation,False
+6207,2:10 Animation,False
+6208,Kinyosha,False
+6211,Thundray,False
+6212,Big Firebird Cultural Media,False
+6213,Lapin Track,False
+6214,Digital Network Animation,False
+6215,UWAN Pictures,False
+6216,GEEKTOYS,True
+6217,REVOROOT,True
+6218,Ezo’la,False
+6219,Juumonji,False
+6220,erozuki,False
+6221,GRIZZLY,False
+6222,CloverWorks,True
+6223,Frencel,False
+6224,Decovocal,False
+6225,TriF studio,False
+6226,ark,False
+6227,Minakata Laboratory,False
+6228,Boyan Pictures,False
+6230,NEXT,False
+6232,CCTV Animation,True
+6233,DeNA,False
+6234,Coastline Animation Studio,False
+6236,An♥Tekinus,False
+6237,Saetta,False
+6238,3xCube,False
+6239,Arvo Animation,True
+6240,Studio Silver,True
+6241,Animation Planet,False
+6242,Majin petit,False
+6243,Kyoto Seika University,False
+6244,Master Lights,False
+6245,Imagica Lab.,False
+6246,Tear-Studio,True
+6247,Nice Boat Animation,False
+6248,XFLAG,False
+6249,Sublimation,False
+6250,Fancy Realize Media,False
+6251,monofilmo,False
+6252,Lesprit,False
+6253,Team YokkyuFuman,False
+6257,Ekura Animal,False
+6258,W-Toon Studio,False
+6259,TOKYO MX,False
+6260,Lide,False
+6261,TRUSS,False
+6262,Children's Playground Media,False
+6263,Samsara Studio,False
+6264,Gekigadan,False
+6265,Wawayu Animation,False
+6266,Light Chaser Animation,True
+6269,Maro Studio,False
+6270,Keica,False
+6271,Griot Groove,False
+6272,Flying Ship Studio,False
+6274,FgG,False
+6275,Polygon Magic,False
+6276,Acca effe,False
+6277,Giga Production,False
+6278,Suzuki Mirano petit,False
+6280,Warpstar Inc.,False
+6281,Stingray,False
+6282,Mippei Eigeki Kiryuukan,False
+6283,Studio Durian,False
+6284,Nur,False
+6285,Bomb! Cute! Bomb!,False
+6288,Maho Film,True
+6289,Drive,True
+6290,G-angle,True
+6291,Studio Guts,True
+6292,ENGI,True
+6294,Wolf Smoke Studio,True
+6295,GAINAX Kyoto,True
+6296,Ishimori Entertainment,True
+6297,Q-Tec,False
+6298,Studio Houkiboshi,True
+6299,Cosmos,False
+6300,Buemon,True
+6301,Studio Crocodile,True
+6302,Hot Zipang ,False
+6303,Anima&Co. ,False
+6304,LICO,False
+6305,Animation Staff Room,True
+6306,ENISHIYA,False
+6307,Monster's Egg,True
+6308,Radio Osaka,False
+6309,Studio Bind,True
+6310,Cygames,False
+6311,Children's Playground Entertainment,True
+6312,Studio KAI,True
+6313,Kadokawa Media House,False
+6314,Okuruto Noboru,True
+6315,SUSPENDERS,True
+6316,ALBACROW,True
+6317,Office Takeout,True
+6318,Pb Animation,True
+6319,ASK Animation Studio,True
+6320,Chongzhuo Animation,True
+6321,Colored Pencil Animation,True
+6322,Seven Stone Entertainment,True
+6323,Paper Plane Animation Studio,True
+6324,Maten Animation,True
+6325,One & All Animation Studio,True
+6326,Gudong Animation Studio,True
+6327,YHKT Entertainment,True
+6328,Dream Shift,False
+6329,Children's Playground Creative,False
+6330,Cheer Digiart,False
+6331,Bandai Namco Arts,False
+6332,Happy Elements,False
+6333,Sharefun Studio,True
+6334,I Will,False
+6335,Coloroom Pictures,True
+6337,Space Neko Company,True
+6338,Coco Cartoon,True
+6339,Good Smile Company,False
+6340,Futabasha,False
+6341,ADK Emotions,False
+6342,Cloud Art,True
+6343,Rastar,True
+6344,Mili Pictures,True
+6345,Public & Basic,True
+6346,TV Aichi,False
+6347,"Yamamura Animation, Inc.",True
+6348,iDRAGONS Creative Studio,True
+6349,Imagineer,True
+6350,Planet Cartoon,True
+6351,Magia Doraglier,True
+6352,SAKURAPRIN Animation,True
+6353,Speed,True
+6355,Beijing Resolution,False
+6356,Korea Investment Partners,False
+6357,Media Castle,False
+6358,Studio Goindol,True
+6359,eigoMANGA,False
+6360,HORNETS,True
+6361,Tokyo Movie,True
+6362,Audio Graphics Institute,False
+6363,FILMONY,True
+6364,D.N. Dream Partners,False
+6365,Office Anemone,False
+6366,"Water Orion, Inc.",False
+6367,Artsvision,False
+6368,Studio Inspire,False
+6369,Hirata Production Japan,False
+6370,MANAA ANIMATION,True
+6371,Yostar Pictures,True
+6372,happyproject,True
+6373,33 Collective,True
+6374,Culture Entertainment,False
+6376,Blaze Studio,True
+6377,ABC Animation,False
+6378,TrioPen Studio,True
+6379,Djinn Power,True
+6380,BigBigSun,True
+6381,FENZ,True
+6382,Tencent Penguin Pictures,False
+6383,LX Animation Studio,True
+6384,Taikong Works,True
+6385,Yi Chen Animation,True
+6386,Green Monster Team,True
+6387,Alpha Animation,False
+6388,7doc,True
+6389,bilibili,False
+6390,Success,False
+6391,Studio LAN,True
+6392,Shengying Animation,True
+6393,Sparkly Key Animation,True
+6394,Magilm Pictures,True
+6395,NetEase,False
+6396,TRCARTOON,True
+6397,Opera House,True
+6398,Tsukimidou,True
+6399,Tamaya Shichiten,False
+6400,CLAP,True
+6401,Sega Toys,False
+6402,Bandai Namco Entertainment,False
+6405,Geidai Animation,True
+6406,Stella Promotion,False
+6407,Pancake,True
+6408,Echoes,False
+6409,Studio Magara,True
+6410,Liberty Animation Studio,True
+6411,Sonilude,False
+6412,Team TillDawn,True
+6413,DMM.futureworks,True
+6414,Team Yamahitsuji,True
+6415,CAAnimation,False
+6416,WolfsBane,True
+6417,AQUA ARIS,True
+6418,Cheerland,False
+6419,Pili International Multimedia,True
+6420,Issen,True
+6421,Crunchyroll,False
+6422,Line Webtoon,False
+6423,BeiJing BoYiChuangWei Digital Media,False
+6424,Sammy,False
+6425,Tianwen Kadokawa,True
+6426,HMCH,True
+6427,Throne Inc.,False
+6428,A-Sketch,False
+6429,Avex Pictures,False
+6430,Lawson Entertainment,False
+6431,KDDI,False
+6432,JR Higashi Nihon Kikaku,False
+6433,STORY Inc.,False
+6434,Wired,True
+6435,Year Young Culture,True
+6436,Fortes,True
+6437,10GAUGE,False
+6438,Gust,False
+6439,Media Notes,False
+6440,Gosay Studio,True
+6441,Nippon Kagaku Miraikan,False
+6442,New People Entertainment,False
+6443,Makaria,True
+6444,Manga Entertainment,False
+6445,Vistec Entertainment,False
+6446,Durufix,True
+6448,Build Dream,True
+6449,l-a-unch・BOX,True
+6450,Cover Corp,False
+6451,Super Normal Studio,True
+6452,I.G Zwei,True
+6453,Hypergryph,False
+6454,Madman Entertainment,False
+6455,Piso Studio,True
+6456,Sprite Animation Studios,True
+6457,Meditation With a Pencil,True
+6459,CALF,True
+6460,Studio Live,True
+6462,Tooniverse,False
+6463,L.,False
+6464,Liverpool,False
+6465,JCF,True
+6466,Nelvana,False
+6467,DRAWIZ,True
+6468,TIA,True
+6469,China Literature,False
+6470,Motion Magic,True
+6471,D.ROCK-ART,True
+6472,Yoshimoto Kogyo,False
+6473,TMX Art,True
+6474,Zhongce Picture,True
+6475,Ruo Hong Culture,True
+6476,Oriental Creative Color,True
+6478,Soyep,True
+6479,Rocen,True
+6480,Zhangyue Pictures,True
+6481,CG Year,True
+6482,Painting Dream,True
+6483,Mote Stop-Motion Animation,True
+6484,Original Force,True
+6485,B.CMAY PICTURES,True
+6486,K.PICTURES,True
+6487,Wanda Film,False
+6488,Sunac Pictures,False
+6489,Aisi Animation Studio,True
+6490,China South Angel,False
+6491,Crius Animation,True
+6492,Hanna Pictures,True
+6493,JJJoy Animation Studios,True
+6494,Aqua Entertainment,True
+6495,MAKING ANIMATION,True
+6496,domerica,True
+6497,Adult Swim,False
+6498,Studio elle,True
+6499,Prhythm Vision,True
+6500,Spell Bound,True
+6501,Tri-Slash,True
+6502,Shinano Kikaku,False
+6504,Dazzling Star,True
+6505,DC Impression Vision,True
+6506,Kuaikan Manhua,False
+6507,Joicy Studio,True
+6508,Yudubai Animation,True
+6511,Emoto Entertainment,False
+6512,STANDTOWER,True
+6513,Seasun Pictures,False
+6514,Dreambox Studio,True
+6517,ODDJOB,True
+6518,Peak Hunt,True
+6519,BYMENT,True
+6520,Tencent Pictures,False
+6521,Dangun Pictures,True
+6522,Great Dreams Cartoon,True
+6523,SideRanch,False
+6524,Studio Massket,True
+6525,IDEOMOTOR,True
+6526,Studio Tumble,True
+6527,Forest Hunting One,True
+6528,FILMKO,True
+6529,Visual Persistence,True
+6530,Youku,False
+6532,NAMU Animation,True
+6533,Pandanium,True
+6534,Joy Pictures,False
+6536,Transcendence Picture,True
+6537,Dancing CG Studio,True
+6538,Xiron Animation,True
+6539,Yofox Culture,False
+6541,BONEDD,True
+6542,Axis Studios,True
+6543,IDREAM Entertainment,True
+6544,Soda Bear Animation,True
+6545,WinSing Animation,True
+6546,GARDEN,True
+6547,Qiyuan Yinghua,True
+6548,Hanabee Entertainment,False
+6549,Zoland Animation,True
+6550,Korean Academy of Film Arts,False
+6551,Sunrise Music,False
+6552,Toonmax Media,False
+6553,SFA Pictures,False
+6554,One Punch,True
+6555,Vie Vision Pictures,False
+6556,Boruntong,True
+6557,Animatsu Entertainment,False
+6558,Visual Flight,True
+6559,Akita Shoten,False
+6560,Hong Ying Animation,True
+6561,AUDIO PLANNING U,False
+6562,SB Creative,False
+6563,Zack Promotion,False
+6564,Heartbit,True
+6566,Sunflowers,True
+6567,studio CANDY BOX,True
+6568,Studio Gohan,True
+6569,Nippon BS Broadcasting,False
+6570,Shueisha,False
+6571,ADK Marketing Solutions,False
+6572,APDREAM,False
+6573,Sunrise Beyond,True
+6574,Central Motion Picture,False
+6575,Gold Valley Films,True
+6576,Zhujiang Film,False
+6579,Ichijinsha,False
+6580,Suiseisha,False
+6582,Fatchi Moxie Studio,True
+6583,Adnero,True
+6584,DMM pictures,False
+6585,Lingsanwu Animation,True
+6586,Saiji,True
+6587,Tyhoo CG,True
+6588,Fast Snail,True
+6589,Studio JEMI,True
+6590,Stellar,False
+6591,Friends,True
+6592,Media Station,False
+6593,SUNBORN Network Technology,False
+6594,Kuro Game,False
+6596,Procen Studio,True
+6598,Charming Fox Animation,True
+6599,Quebico,True
+6600,Nichion,False
+6601,Akatsuki,True
+6602,Sumzap,False
+6603,Yoshimoto Music,False
+6604,BANDAI SPIRITS,False
+6605,Marui Group,False
+6606,Pokelabo,False
+6607,Azone International,False
+6608,Bushiroad Music,False
+6609,Bushiroad Creative,False
+6610,Banpresto,False
+6611,Septeni Holdings,False
+6612,FuRyu,False
+6613,Creators Dot Com,True
+6614,Happinet,False
+6615,Straight Edge,False
+6616,BS11,False
+6617,Dazed,False
+6619,Aeon Entertainment,False
+6620,Nippon Television Network,False
+6621,Bit grooove promotion,False
+6622,Nagoya TV Housou,False
+6623,Dentsu Meitetsu Communications,False
+6624,MooGoo,True
+6625,Design Factory,False
+6627,Qubic Pictures,True
+6628,CGCG Studio Inc.,True
+6629,CGCG,False
+6630,TANOism,True
+6631,Grooove,False
+6632,POEYAMAworks,False
+6633,Anime Beans,False
+6634,East Fish Studio,True
+6635,Infinity Vision,True
+6636,DMM music,False
+6637,Daiichi Kosho Company,False
+6638,studio MOTHER,True
+6639,exsa,True
+6640,MAZRI,False
+6641,Asaka Animation,False
+6642,China Wit Media,False
+6643,White Paper Animation,True
+6644,Linksure Literature,False
+6645,HM Heros,True
+6648,Comic Studio,False
+6649,Liyu Culture,True
+6650,People's China,False
+6651,Unity of Knowledge and Action Animation,True
+6652,New Star Press,False
+6653,CHOSEN,True
+6654,Xuni Pictures,True
+6655,BeDream,False
+6656,Delight Animation,True
+6657,Painted Edge,True
+6659,SJYNEXCUS,True
+6661,KIO STUDIO,True
+6662,717 Studio,True
+6663,TMS Music,False
+6664,Kanon,False
+6665,Fields,False
+6666,KLab,False
+6667,Medicos Entertainment,False
+6668,Cloud22,False
+6669,Rakuten,False
+6670,GYAO!,False
+6671,BookLive,False
+6674,GREE,False
+6675,Ai Addiction,False
+6676,Animatic,False
+6677,MAGNET,False
+6678,entama,False
+6679,Docomo Anime Store,False
+6680,marone,False
+6681,PARCO,False
+6682,Teichiku Entertainment,False
+6683,e-notion,False
+6684,Sony PCL,False
+6685,DMM Games,False
+6686,Take-Y Inc.,True
+6687,FLAT STUDIO,True
+6688,KAMITSUBAKI STUDIO,False
+6689,Amumo 98,False
+6690,AYUMI ONE.,False
+6691,Cloud22,False
+6692,Hyoin Entertainment,True
+6693,The Monk Studios,True
+6694,Keika Co. Ltd.,True
+6695,Brave Group,False
+6696,FABTONE,False
+6697,Aha Entertainment,False
+6698,KADOKAWA,False
+6699,dugout,False
+6700,Mango TV,False
+6701,Ichigo Animation,True
+6702,Comic Animation,True
+6704,White Lily,True
+6705,Studio Gazelle,True
+6706,GYORAI EIZO,False
+6707,Japan Volleyball Association,False
+6708,Fuji Creative Corporation,False
+6709,Tohan,False
+6710,E-DEHI Animation Studio,True
+6711,P.I.C.S.,True
+6712,Gift-o’-Animation,True
+6713,Myrica Music,False
+6715,Toy's Factory,False
+6716,SEGA,False
+6718,Qianqi Cartoon,True
+6719,1IN,True
+6720,NTV Music,False
+6721,Arc Anime,True
+6722,ITS CARTOON,True
+6723,Creative Power Entertaining,True
+6724,SMG Pictures,True
+6725,Taomee,True
+6726,Tiantai Animation,True
+6727,Golden Eagle Cartoon,False
+6728,BAKKEN RECORD,True
+6729,miHoYo Anime,False
+6730,wonderium,True
+6731,miHoYo,False
+6732,Escape Velocity Animation,True
+6733,Elias,True
+6734,Cyclone Graphics,True
+6735,Infinity Animation,False
+6736,Transistor Studio,True
+6737,Production +h,True
+6738,Studio Palette,True
+6739,Amusement Media Academy,False
+6740,Good Smile Film,False
+6741,Hayakawa Shobou,False
+6742,Techno Sound,False
+6743,Toho Music,False
+6744,Alibaba Pictures,False
+6745,Heart Company,False
+6746,Heartyware,False
+6747,Cocktail Media,True
+6748,ANDo,False
+6749,CEKAI,False
+6751,OZ,True
+6752,Mousou Senka,True
+6753,Mag Garden,False
+6754,Studio Kafka,True
+6755,Sound Team Don Juan,False
+6756,Coyote,False
+6757,Yinhe Changxing Culture,True
+6758,Sony Music Solutions,False
+6759,Tapioca,False
+6760,October Media,True
+6761,WOWMAX,False
+6763,Yomiuri TV Enterprise,False
+6764,Jinnan Studio,False
+6765,Ashisuto,False
+6766,TSUTAYA,False
+6767,Top Marshal,False
+6768,LHL Culture,False
+6769,U17,False
+6771,Selecta Visión,False
+6772,Studio Ten Carat,True
+6773,Unimedia,False
+6774,Xiyang Culture,True
+6775,TThunDer Animation,True
+6776,Doumu Animation,True
+6778,Wonder Cat Animation,True
+6779,Mopi,False
+6780,Reike Eyes Animation,True
+6781,Legs,False
+6782,My Theater D.D.,False
+6783,Kanetsuu Investment,False
+6784,Global Solutions,False
+6785,Mirai Koujou,False
+6786,BloomZ,False
+6787,Netflix,False
+6788,Ten Tails Animation,True
+6789,Yi Animation,True
+6790,Manga Productions,False
+6791,Cartoon Saloon,True
+6792,SAMG Animation,True
+6793,Gambit,True
+6794,ManHoo Culture,True
+6795,MMT,True
+6796,BS Asahi,False
+6797,studio daisy,True
+6798,pH Studio,True
+6801,Mukuo Studio,False
+6802,One Animation,False
+6803,Yue Dong Culture,False
+6804,TUBAn,True
+6805,Atoonz,True
+6806,Touyou Recording,False
+6807,Hokkaidou Bunka Housou,False
+6808,C-one,False
+6809,MediaNet Pictures,False
+6810,AMG Entertainment,False
+6811,Miyazaki Broadcasting,False
+6812,Christmas Holly,False
+6813,Noovo Inc.,True
+6814,Studio Ugoki,True
+6815,DMM.com,False
+6816,Zipang,False
+6817,CBC TV,False
+6818,81 Produce,False
+6819,Micro Magazine Sha,False
+6820,Picsys,True
+6821,HJ Holdings,False
+6822,Shufunotomo,False
+6823,Dai Nippon Printing,False
+6824,OOZ Inc.,False
+6825,Jichitai Anime,True
+6826,INDIVISION,True
+6827,Sorajima Studio,True
+6828,FLAGSHIP LINE,True
+6832,Qiying Animation,True
+6833,We've,False
+6834,Xing Yi Kai Chen,True
+6835,Star Hunter Animation,True
+6836,Energy Studio,False
+6837,Liu Bai Entertainment,False
+6838,BETOBE,True
+6839,Fujian Ziyan Animation Technology,False
+6840,studio hb,True
+6841,SKY Perfect,False
+6842,JY Animation,False
+6843,Kun Animation & Comic,True
+6844,Green Ooita,True
+6845,Xiaoying Feiyang Pictures,True
+6846,Wulifang Animation,True
+6847,5 Inc.,True
+6848,Arect,True
+6849,Cinepix,True
+6850,Hurray!,True
+6851,Tablier Communications,False
+6852,Studio 1st,True
+6853,TWR Entertainment,True
+6854,NewGeneration,True
+6855,Shinshokan,False
+6857,S.o.K,True
+6858,BREAKBOTTLE,True
+6859,Musashino Art University,True
+6861,Youliao Studio,True
+6862,Shandong Radio & TV Media Group,False
+6863,Contents Seed,False
+6866,G-lam,True
+6867,Colored Pencil Animation Japan,True
+6868,Kansai TV,False
+6869,KYORAKU,False
+6871,Sonokong,False
+6872,Choirock,True
+6877,F.M.F,False
+6878,JTB Next Creation,False
+6879,MMDGP,False
+6880,Chuukyou TV Broadcasting,False
+6881,Nippon Crown,False
+6882,Sumitomo Corporation,False
+6883,Kotobukiya,False
+6884,Sansan Studio,True
+6888,Tokyu Agency,False
+6889,VCRWORKS,True
+6890,INCS toenter,False
+6891,Bushiroad Move,False
+6892,Forecast Communications,False
+6896,Animate Film,True
+6899,Daiko,False
+6900,Asura Film,True
+6902,44℃ Baidoku,False
+6905,NEC Avenue,False
+6907,Flavors Soft,True
+6909,kidsland,False
+6910,Azeta Pictures,True
+6911,Dawn Picture,True
+6913,D’ART Shtajio,True
+6914,Grayscale Arts Inc.,False
+6916,Smart Dragon,False
+6917,Story Culture,False
+6918,BlueArc Animation Studio,True
+6919,Hyper Dimension Interactive Entertainment,False
+6921,Pai Naodai Animation,True
+6922,WinFuture Media,False
+6923,Medo,True
+6924,Aurora,True
+6925,Yixiang Culture,True
+6926,Red Dragon Pictures,False
+6927,Jiang Toon Animation,True
+6928,BooKong Culture,True
+6929,Paintfree,True
+6930,Bandai Namco Shanghai,False
+6935,Chirying Culture,True
+6937,WEIDAO,False
+6938,Boundary Apocalypse,False
+6939,Tama Art University,False
+6940,Voyager Entertainment,False
+6941,HuaMei Animation,True
+6942,Panda Studio,False
+6943,Poly Animation,True
+6944,Toei Agency,False
+6945,Picante Circus,False
+6946,Rabbit Gate,True
+6949,Studio OX,True
+6950,Story Effect,True
+6952,Kobe Design University,True
+6953,Laftel,False
+6955,On-Lead,False
+6956,Brave Hearts,False
+6957,EXNOA,True
+6959,Feng Donghua Culture,True
+6960,Atelier Pontdarc,True
+6961,Global Digital Creations,False
+6962,Office 8-ban,True
+6965,Far Sun Film,False
+6967,Spooky graphic,True
+6968,Live2D Creative Studio,True
+6969,Black Flag,False
+6970,qmotri,True
+6971,Chongliyuhua,True
+6972,Union Creative,False
+6973,GOT,False
+6974,Tsukisuzusha,False
+6975,KeroQ,False
+6976,N43 Project,False
+6977,Ruichen Pictures,True
+6978,Hehe Pictures,False
+6979,Coco Legends,True
+6980,Coco Games,False
+6981,Village Studio,True
+6982,LIDENFILMS Kyoto Studio,True
+6986,Kourin Mitsuzou Koubou,False
+6987,Golden Scene,False
+6988,Simage Animation,True
+6989,Observatory Animation,True
+6990,Azure Sea Studios,False
+6991,Yuewen Animation & Comics,False
+6993,Smile Company,False
+6994,BS Nippon,False
+6995,Exa International,False
+6996,A3,False
+6997,Bunka Housou,False
+6998,TO Books,False
+6999,Tokyo Animator Gakuin,False
+7000,NEW SELECT,False
+7001,Tsuburaya Eizou,False
+7002,Quad,True
+7003,Tencent,False
+7005,Fosun Entertainment Japan,False
+7006,Bibury Animation CG,True
+7008,Project Studio Q,True
+7009,CMI,False
+7010,OVERLAP,False
+7012,CBC Radio,False
+7014,Quaras,False
+7015,Scarlet,False
+7016,China Film Group,False
+7018,STUDIO MORIKEN,True
+7019,Amuse Soft Entertainment,False
+7020,eFrontier,False
+7021,Coamix,False
+7022,TEATRO Nishi Tokyo Studio,True
+7025,Horipro International,False
+7028,CREST,False
+7029,WarRock,False
+7033,Pass Media,True
+7034,STEREOTYPE Inc.,True
+7035,Alfred Imageworks,True
+7036,maxilla,False
+7037,PACHINKO&SLOT ISLAND,False
+7038,Tecomeno Y,False
+7041,Kigumi,True
+7042,Fantasy Westward Journey,False
+7043,Passion Paint Animation,True
+7044,Thunder River,True
+7045,Maple Toon,True
+7046,MOJO,True
+7048,He Zhou Culture,True
+7049,CMC Media,True
+7050,Red Dog Culture House,True
+7051,Xuanyuan,False
+7052,Origin Chasing,True
+7053,Wenzhou Mengbu Anime Design,True
+7054,Hui Guang Studio,True
+7055,Man Man,False
+7056,Magilm Comic,False
+7057,Kung Fu Frog Animation,True
+7061,Hua Dream,True
+7063,iDreamSky,False
+7064,Flint Sugar,True
+7065,ZET,False
+7066,Hayabusa Film,True
+7067,D-techno,False
+7069,Kaohsiung Film Fund,False
+7070,FIREBUG,False
+7072,Soeishinsha,False
+7073,UOU Studio,True
+7074,Universal Music Japan,False
+7075,NHN Comico,False
+7076,Lawson,False
+7077,C&I Entertainment,False
+7078,Omega Pictures,False
+7079,ONE MUSIC,False
+7080,Omnibus Promotion,False
+7081,Age Global Networks,False
+7082,TOP-INSIGHT,False
+7083,Sheng Guang Qishi Tuan,True
+7084,Geneon Entertainment,False
+7085,kitsutsuki,True
+7088,Bushiroad Media,False
+7089,S-Wood,False
+7090,YAMATO WORKS,True
+7091,YAMATOWORKS,True
+7092,Qzil.la,False
+7093,Plott,True
+7094,eStream,False
+7095,Scooter Films,True
+7097,Live Viewing Japan,False
+7098,Universal Star Animation,True
+7099,China Youth New Power Pictures,False
+7100,Soular Animation,True
+7103,Shufu to Seikatsusha,False
+7104,Nihon Narration Engi Kenkyuujo,False
+7105,NTT Solmare,False
+7106,NOKID,True
+7107,Staple Entertainment,True
+7108,Sunshine Corporation,True
+7109,Asahi Housou,False
+7110,ORENDA,True
+7111,Fantasier Animation,True
+7112,Character Plan,True
+7113,NTT Plala,False
+7114,U-NEXT,False
+7115,MIGHTY MEDIA,False
+7116,Shenman Entertainment,True
+7117,Xuanshi Tangmen,False
+7118,Aoni Production,False
+7119,MontBlanc Pictures,True
+7120,SIDO,True
+7121,Wanhe Huyu,True
+7122,Benlai Pictures,False
+7123,Kaishu Story,False
+7124,UYoung,False
+7125,Spiritual Wealth Club,False
+7126,Sanwuchu Education,False
+7127,Ronga Movie Art,False
+7128,Contrail,True
+7129,Micro House,False
+7130,Sun Television,False
+7131,Simplicity,False
+7132,Joy Works,False
+7133,Block 12,True
+7134,Lilith Games,False
+7135,Duoling Cartoon,True
+7137,Bandai Namco Filmworks,False
+7138,Bandai Namco Music Live,False
+7139,Koei Tecmo Games,False
+7140,Hochi Shimbun,False
+7141,Hakuhodo,False
+7142,f4samurai,False
+7143,Xin Manhua,False
+7145,Tencent Games,False
+7146,Tamakoshi,False
+7147,MusicRay`n,False
+7148,Alice,False
+7149,Beyond C.,False
+7150,Omega Project,False
+7151,MUSE,False
+7152,flaggs,False
+7153,Laulea Works,False
+7154,STUDIO 6'oN,True
+7155,TV Asahi Music,False
+7156,Universal Music,False
+7157,Chuugai Kougyou,False
+7159,Goodshow Animation,False
+7160,Happinet Phantom Studios,False
+7161,arma bianca,False
+7162,YOMIURI BRAND STUDIO,False
+7163,Bergamo,False
+7164,HTC,False
+7165,Rainbridge Animation,True
+7166,NetEase Games,False
+7167,Melonbooks,False
+7168,CTW,False
+7169,Tohjak,False
+7170,Video Market,False
+7171,Hifumi Shobou,False
+7172,Starry Cube,False
+7173,Office Nobu,False
+7174,SUPA LOVE,False
+7175,Holoimua,False
+7176,ANNEL,False
+7178,Kakao Japan,False
+7179,Chaos Union,False
+7183,ABC Frontier,False
+7184,Liber Entertainment,False
+7186,Warner Bros. Eiga,False
+7189,yell,True
+7193,TECARAT,True
+7194,Hot Game Studio,False
+7195,Front Wing,False
+7196,Fantawild Animation,True
+7197,CMC Pictures,False
+7198,Jintu Pictures,True
+7199,Studio Lings,True
+7200,Studio 8 Dogs,True
+7201,Warner Home Video & Digital Distribution,False
+7202,No Side,True
+7203,Mixer,False
+7204,North Stars Pictures,False
+7205,CA-Cygames Anime Fund,False
+7207,Aquatone,False
+7208,Daiichi Shoukai,False
+7209,Shounen Gahousha,False
+7210,China Science Daily,False
+7211,ScienceNet.cn,False
+7212,Magical Kingdom Anime (HK),False
+7213,Shion,True
+7215,Heart & Soul Animation,True
+7217,DELiGHTWORKS,False
+7219,Riot Games,False
+7220,STUDIO SOTA,True
+7221,Cloud Culture,False
+7222,SPRiNG,False
+7223,Taiyo Kikaku Co.,False
+7224,EXPLORERS JAPAN,False
+7225,Liber,True
+7226,AKABEiSOFT2,False
+7227,Bilibili Comics,False
+7228,Da Yu,True
+7229,E&H Production,False
+7230,Asahi Broadcasting Corporation,False
+7231,HG Entertainment,False
+7232,CyberAgent,False
+7233,EPX,False
+7234,Aquaplus,False
+7235,Being,False
+7236,Production Ace,False
+7237,GREE Entertainment,False
+7238,Takeshobo,False
+7239,ibis Capital Partners,False
+7240,Gyokkoudou,False
+7241,TV Nagasaki,False
+7242,Cloud,False
+7243,Energy and System Planning,False
+7244,Fever Creations,True
+7245,Days,False
+7246,Animax Broadcast Japan,False
+7247,LDCX,False
+7248,GeeXPlus,False
+7249,TV Tokyo Communications,False
+7250,Ensky,False
+7251,Pia,False
+7252,Universal Entertainment,False
+7253,AOI Pro.,False
+7254,Studio N,True
+7255,Konami Digital Entertainment,False
+7256,Yoyogi Animation Gakuin,False
+7257,Stray Cats,False
+7259,STARUPCC,False
+7260,Minovate,False
+7261,Gravity Well,True
+7262,Tip Top,False
+7263,CompTown,True
+7265,Vooz Character System,True
+7266,Craft Egg,False
+7267,Panda Tower Studio,True
+7270,Skyloong,True
+7271,Yokaverse,False
+7272,Fengyun Animation,True
+7273,Fafudie Animation,False
+7274,COL Digital Publishing,False
+7282,Wuhu Studio,False
+7283,Daysview Animation,True
+7284,Gekkou,True
+7285,Toei,False
+7286,Yasuda Genshou Studio by Xenotoon,True
+7287,TokyoToon,False
+7288,Gale,True
+7290,Otomate,False
+7291,Poni-Pachet,False
+7292,Hobibox,False
+7293,Fun Age Pictures,False
+7294,CLOUDHEARTS,True
+7295,Xiaolan Friends,True
+7296,LINE FRIENDS,False
+7297,Rialto Entertainment,False
+7298,Shangshui Original,True
+7299,Bandai Namco Online,False
+7300,Kill Time Communication,False
+7301,Honglu Technology,True
+7302,Xiaoming Taiji,False
+7305,Qingxiang,True
+7306,Qu Yue Technology,False
+7307,Yostar,False
+7308,Aiming,False
+7309,newgin,False
+7310,Kcontents,False
+7311,Niigata Sogo Television,False
+7312,BS Nittele,False
+7313,Happinet Media Marketing,False
+7314,Level-5,False
+7315,Future Leap,False
+7316,coly,False
+7317,Nihon Keizai Koukokusha,False
+7318,MediBang,False
+7319,Ijigen TOKYO,True
+7320,UchuPeople,True
+7321,Sound Cadence,False
+7322,Gen Long Culture,True
+7323,Space Shell,True
+7324,B.Cool Studio,True
+7325,Green Planet Studio,True
+7326,Shanghai Phantom Animation,True
+7328,Shi Qi Yu Mo,True
+7329,Mili Digital,True
+7331,Tsumugi Akita Anime Lab,True
+7335,Anime Consortium Japan,False
+7337,REGARO,True
+7338,Aquastar,True
+7339,Pingo Entertainment,True
+7340,Hawkeye,False
+7341,Studio Mir,True
+7344,Studio Nanahoshi,True
+7345,GEEK PICTURES,False
+7346,Boundary,True
+7347,TVAadvance,False
+7348,BUG FILMS,True
+7349,Saber Links,False
+7350,Hagoromo,False
+7351,Kayou,False
+7352,Elite Animation,True
+7353,WWWave,False
+7354,SANKYO,False
+7355,CD PROJEKT RED,False
+7356,USERJOY Technology,False
+7357,SYOU,False
+7358,NADA HOLDINGS,False
+7359,CHOCOLATE,False
+7360,Mixi,False
+7361,DONUTS,False
+7362,Voil,True
+7363,Kaca Entertainment,True
+7364,Netflix Anime Creators' Base,True
+7365,Showgate,False
+7366,Fujimishobou,False
+7367,IMAGICA DIGITALSCAPE,True
+7368,TOHO animation STUDIO,True
+7369,Fugaku,True
+7370,Marvelous Interactive,False
+7371,Folium,True
+7372,evg,True
+7373,qooop,False
+7374,mobanimation,True
+7375,Square Pictures,True
+7376,DNA,True
+7377,Next Media Animation,True
+7378,soket,True
+7379,maroyaka,True
+7380,Torudaya,False
+7381,KIKO,True
+7382,UNEND,True
+7383,Studio Fusion,True
+7384,BLUE LYNX,False
+7385,100studio,True
+7386,Alcon Entertainment,False
+7387,I was a Ballerina,True
+7388,Comic Smart,False
+7389,HIKE,False
+7390,Kizuna AI,False
+7391,Colopl,False
+7392,Pyramid,False
+7395,HERO'S,False
+7396,Daito Giken,False
+7397,HIAN,False
+7398,D&C WEBTOON Biz,False
+7399,Xtorm,True
+7401,Onahama Community Development Citizen Council,False
+7402,SPO Entertainment Inc.,False
+7403,CULTURE PUBLISHERS,False
+7404,D-Create,False
+7405,Tang Kirin Culture,True
+7406,Thymos Media,True
+7407,SoulCreative,False
+7408,Studio Add,True
+7410,GARNET,False
+7411,No Future,False
+7412,Saber Project,True
+7413,G.S. Pictures Animation,True
+7414,Younuo Animation & Comics,False
+7415,Chuangqi Studio,False
+7416,G.H.Y. Culture & Media,False
+7417,Bright Studio,True
+7418,Dashen Entertainment,False
+7419,XMOV,True
+7422,Mandrill Picture Corp,True
+7423,Orcen,True
+7424,Pure Arts,True
+7426,Bianyue Culture,False
+7427,Beelzebufo,False
+7428,Sasayuri,False
+7429,REMOW,False
+7430,Vobile Japan,False
+7431,Wonderful Works,False
+7432,SAFEHOUSE,True
+7433,Nittele Wands,False
+7434,Hero Garage,False
+7435,B ZONE,False
+7436,Kappa Entertainment,False
+7437,Tencent Japan,False
+7439,Sola Entertainment,False
+7440,EOTA,True
+7441,SEGA Entertainment,False
+7442,Bit promotion,False
+7443,YOYOmiracle,True
+7444,STUDIO SIERRA,False
+7445,Fanqie,False
+7446,Liliyabi,True
+7447,KUAIYING,True
+7449,I.O.I.,False
+7450,Anyzac,True
+7451,Whatever,False
+7452,PPURI,True
+7454,Anime Antenna Group,True
+7455,Anime Antenna Iinkai,True
+7456,Point Pictures,True
+7457,Ocon Studios,True
+7458,JIN,False
+7459,Plus Seven,False
+7460,AlphaPolis,False
+7461,Stay Luck,False
+7462,GCrest,False
+7463,STUDIO POLON,True
+7464,Kakao piccoma,False
+7465,MBC Anime / TOKYOPOP,False
+7466,San Blas Animation,False
+7467,Mainichi Eigasha,True
+7468,Seoul Animation,True
+7469,Zhuo Hua Network,True
+7471,Anime Tokyo,True
+7472,Imagica Infos,False
+7474,MOE,True
+7475,ROLL2,True
+7476,Team OneOne,True
+7477,Campfire Aniworks,True
+7478,AM Studios,False
+7479,Chiptune,True
+7480,capibara,False
+7481,NatsumeAtari,False
+7482,Alke,True
+7483,Andraft,True
+7484,Netmarble,False
+7485,D&C MEDIA,False
+7486,AbemaTV,False
+7487,SCISSORS BLITZ,False
+7488,TV Hokkaidou,False
+7489,nanibito ,True
+7490,LINE Digital Frontier,False
+7491,BS TV Tokyo,False
+7492,Atelier Platz,True
+7494,KONAMI animation,True
+7495,Chuangpu Animation Studio,True
+7496,Miyu Productions,True
+7498,Shanghai Longcang Cultural Creative Company,True
+7499,Ke Yue Xue Zi,True
+7500,Gendai Production,False
+7501,Teddy,True
+7502,Creative House Pocket,True
+7503,STUDIO EIGHTCOLORS,True
+7504,REILS,True
+7505,Soigne,True
+7506,DAXEL,False
+7507,enish,False
+7508,UNLIMITED PRODUCE by TMS,False
+7509,East Press,False
+7510,SLOW TIDE,False
+7511,Kouichi Shinyou Kinko,False
+7512,Golf Digest Company,False
+7513,Fusion Product,False
+7514,GEAR STUDIO,True
+7515,Studio Outrigger,True
+7516,GA-CREW,True
+7517,PIERROT FILMS,True
+7521,Atelier Bitol,True
+7523,Subaru,False
+7524,Saber Works,True
+7526,Qrout,False
+7527,TBS Sparkle,False
+7528,SHINE Partners,False
+7529,Tokyo Sogensha,False
+7530,AmiAmi,False
+7531,Imageworks Studio,True
+7532,Dreamusic,False
+7533,Frontier International,False
+7534,Chuo Eigaboeki,False
+7535,Odessa Entertainment,False
+7536,MASAKA,False
+7537,LAPONE Entertainment,False
+7538,JR Toukai Agency,False
+7539,Rouseact,True
+7543,CHANCE iN,False
+7544,C&S Production,True
+7545,DJI,False
+7546,Studio Kingyoiro,True
+7547,mimoid,False
+7548,AnimationID,False
+7549,Sunny Gapen,True
+7550,Studio Ranmaru,True
+7551,Rejet,False
+7552,Motherland Entertainment,True
+7553,Shobi University,True
+7554,Studio Magic Zoo,True
+7555,ROSENFILM,False
+7556,I&S Factory,True
+7557,Balus,False
+7558,Studio HUIT,True
+7559,Aka no Joou Kasetsu,True
+7560,Kyocera,False
+7561,T.O Entertainment,False
+7562,Madosoft,False
+7563,Television Nishinippon Corporation,False
+7564,Video Promotions,False
+7565,TV Tokyo Direct,False
+7566,Zero-G Act,False
+7567,TC Entertainment,False
+7568,SKY Perfect Pictures,False
+7570,D & D Pictures,True
+7571,IKEAnimations,True
+7572,LOCUS Animation,True
+7574,Point Five Creations,True
+7575,studio LEO,True
+7576,BELLNOX FILMS,False
+7577,studio Stellation,True
+7580,Sunlight Entertainment,False
+7582,ILCASHIPS,True
+7583,ANYCOLOR Inc.,False
+7584,Studio Mangosteen,True
+7585,bones film,True
+7586,Qruppo,False
+7588,StudioGOONEYS,True
+7589,Miota Studio,True
+7590,Jitsugyo no Nihon Sha,False
+7591,Animoca Brands Japan,False
+7592,Ashibi Company,False
+7593,KADOKAWA Game Linkage,False
+7594,SEEC,False
+7595,JR Nishi Nihon Communications,False
+7596,AniTone,False
+7597,Wonderland,True
+7598,LINE Yahoo!,False
+7599,ANICI,False
+7600,Good Smile China,False
+7602,Perfect Kunpeng,True
+7603,Youngsilup,False
+7604,Pierce Visual Works,True
+7605,Kumarba,True
+7606,Studio Clutch,True
+7607,Crew Cell,True
+7608,Giggly Box,False
+7610,LinQ,True
+7611,REIRS,True
+7612,A4works,True
+7613,AMAKAWAANIMATION,True
+7614,NAGOMI,True
+7615,HS PICTURES,True
+7616,Frebari,False
+7617,Dyna Method,True
+7618,Konyoshi,True
+7619,Itouchuu Shouji,False
+7620,Ryuu M's,True
+7621,animation studio42,True
+7622,TOHO NEXT,False
+7624,Studio MAGICPOT,True
+7625,Lingke Culture,True
+7626,Ensak Entertainment,True
+7627,Aurora World,False
+7628,Planet Studios,True
+7629,MARU animation,True
+7630,Keyring,True
+7631,Iconix Entertainment,True
+7632,Kachigarasu,True
+7633,IKIF+,True
+7634,Type ZERO,True
+7635,Theatre Academy,False
+7636,Bros.Bird,False
+7637,PICKUP,False
+7638,Production Kai,True
+7639,Greenleaf Animation,True
+7640,FUNNY MOVIE,True
+7641,Drecom,False
+7642,Fujishouji,False
+7643,Arc System Works,False
+7644,Shueisha DeNA Projects,False
+7645,Fujipacific Music,False
+7646,HUNET,False
+7647,Koshidaka Holdings,False
+7648,Aria Entertainment,False
+7649,Dou-Raku,True
+7650,STUDIO POLARIS,True
+7654,SOUL CREATIVE,True
+7655,Suzume,True
+7658,KOKO ENTERPRISE,False
+7660,Rockwell Eyes,True
+7661,Nur edel,False
+7662,Fun Flux Entertainment,True
+7663,dadab,False
+7665,Kagome Company,True
+7666,5BRICKS,True
+7667,Raiose,True
+7668,Production Eureka,False
+7669,BROSTA TV,False
+7671,STUDIO PPURI,True
+7673,Yamiken,True
+7675,Taito,False
+7676,Com2uS,False
+7677,NK Animation,False
+7678,Warner Music Japan,False
+7679,TV Shinshu Enterprise,False
+7680,Fujio Productions,False
+7682,Psyde Kick Studio,True
+7683,NEWON,True
+7684,INREALITY,True
+7685,Nogizaka46,False
+7686,Y&N Brothers,False
+7687,Tsumupapa,True
+7688,BENTEN Film,True
+7689,Hakuhodo DY Media Partners,False
+7690,SOFA STUDIO,True
+7691,HAPPYMAN♥,True
+7692,hotarubi,False
+7693,CUE,True
+7694,studio maf,True
+7696,Buyuu,True
+7697,Kogado Studio,False
+7698,Datama Film,True
+7699,General Music,False
+7700,AtoriE,True
+7701,NICHICALINE,True
+7702,Toon Harbor Works,True
+7703,Trash Studio,True
+7704,Ziine Studio,True
+7705,LDH Digital,False
+7706,Eallin,True
+7708,LDH JAPAN,False
+7709,CHET Marketing,False
+7710,INSPION EDGE,False
+7711,Sun Electronics,False
+7712,KMS,False
+7713,Shinchosha,False
+7714,Yoshimoto Broad Entertainment,False
+7715,BS Yoshimoto,False
+7716,Iwate Menkoi TV,False
+7717,DOLESS,True
+7718,PLAYISM,False
+7719,Petit Depot,False
+7721,Nyan Pollution-ω-,True
+7722,studioDOT,True
+7723,Wonder Farm,False
+7724,Mouse,True
+7725,Studio Chromato,True
+7726,Locus Corporation,False
+7727,JIUBAO ANIMATION,True
+7731,Axis,True
+7732,studio VOLT,True
+7733,T-ZERO FACTORY,True
+7734,EXCEED ENTERTAINMENT,False
+7735,Atelier Peuplier,True
+7736,Anhui Yingyiyuan Culture Communication,True
+7737,THINKR,False
+7739,NHK Educational,False
+7740,Garage Film,True
+7741,Bells&Whistles,True
+7742,EVOLROAR,True
+7743,VIC GAME STUDIOS,False
+7744,HAYATE,False
+7745,ROCK'N ROLL MOUNTAIN,True
+7746,Doraku,True
+7747,Shizuoka Housou,False
+7748,STARRY,False
+7749,Hanho Heung-Up,True
+7750,KBS,False
+7752,RKB Mainichi Housou,False
+7753,Hokkaidou Housou,False
+7754,Vaka,False
+7755,HYBE JAPAN,False
+7756,Clare Voice,False
+7757,Aura Studio,True
+7758,AMUSE CREATIVE STUDIO,False
+7760,Hyundai,False
+7761,New Deer,False
+7762,STUDIO EEK,True
+7763,Kanazawa College of Art,False
+7765,Fujiko F Fujio Productions,False
+7766,ADK Holdings,False
+7767,Onakama,True
+7768,h.m.p,False
+7769,DigiCube,False
+7770,SUGARLESS FACTORY,True
+7772,Studio Artegg,True
+7773,SLEE PRODUCTION,True
+7774,Studio BAZOOKA,True
+7775,CJ ENM,False
+7776,AlcedoAlcy,True
+7777,Myung Films,False
+7778,Studio Roomer,True
+7779,Origin Animation,True
+7780,Warner Bros. Entertainment,False
+7782,Akatsuki Media Studio,True
+7783,24.5 Image Production,False
+7784,Kinseijin Firm,True
+7785,Ningbo Minhe Film And Television Animation,True
+7786,Digital Amuse,False
+7787,Tohoku University of Art and Design,False
+7788,MUSUHI,True
+7789,Double Eagle,True
+7790,Studio Shelter,True
+7791,Creadom8,True
+7792,FuRyu Pictures,True
+7794,JUVENAGE,True
+7795,Grass,True
+7796,SEAGULL,True
+7798,Daily Plan.net,True
+7800,studio keel,True
+7801,viviON,False
+7802,MANGA Contents Promote Organization,False
+7803,SO-DO Creative,False
+7804,SENTAI,False
+7805,Cypic,True
+7806,Seibu Tetsudou,False
+7807,Tokyu,False
+7810,Aisle,True
+7812,ChungKang College of Cultural Industries,False
+7813,Seva,True
+7815,Yien Animation,True
+7817,Lotte Entertainment,False
+7821,V1 Studio,True
+7822,Okamoto Condoms,False
+7823,The Yanai Initiative,False
+7824,Waseda University,False
+7825,ANIMETRONICA,True
+7826,Starship,False
+7827,ROI VISUAL,True
+7831,jeux d'eau,False
+7832,SYSTEM SERVICE,False
+7833,whomor,False
+7834,Studio SUNHAN,True
+7835,Sanyo Bussan,False
+7836,Starts Publishing Corp,False
+7837,HEIWA,False
+7838,VIZ Media Japan,False
+7839,Takarajimasha,False
+7840,Sumiseki,False
+7841,brainsync,False
+7842,Chiba TV Housou,False
+7843,TV Kanagawa,False
+7844,TV Saitama,False
